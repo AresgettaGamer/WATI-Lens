@@ -1,1 +1,49 @@
-
+{
+  "format_version": 2,
+  "metadata": {
+    "authors": [
+      "AresgettaYT"
+    ],
+    "product_type": "addon"
+  },
+  "header": {
+    "name": "WATI Lens RP \u2014 v1.0.0",
+    "description": "Recursos HUD de WATI Lens v1.0.0: marcos, iconos, inventarios y UI.",
+    "min_engine_version": [
+      1,
+      21,
+      130
+    ],
+    "uuid": "ec55f537-5b47-483b-b2f6-dd3c30450d84",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "pack_scope": "world"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "223364c5-369d-4eb1-89ba-ded072906850",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "ea0408b8-6afb-4784-b7a7-d05b703790d1",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}
