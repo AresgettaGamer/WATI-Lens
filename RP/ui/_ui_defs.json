@@ -1,0 +1,8 @@
+{
+  "ui_defs": [
+    "ui/wati_lens_waila/common.r4ui",
+    "ui/wati_lens_waila/entity.r4ui",
+    "ui/wati_lens_waila/main.r4ui",
+    "ui/wati_lens_waila/tile.r4ui"
+  ]
+}

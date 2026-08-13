@@ -1,0 +1,529 @@
+{
+	/* r4isen1920によって作成されました | MITライセンス */
+
+	"namespace": "wati_lens_main",
+
+	"main@common.empty_panel": {
+		"size": ["100%cm", "100%cm"],
+
+		/* 他のすべての上に設定 */
+		"$layer": 1,
+		"layer": "$layer",
+
+		"$var_title_text": "($var_title_text1 - '__lens:anchor.top_left__' - '__lens:anchor.top_middle__' - '__lens:anchor.top_right__' - '__lens:anchor.left_middle__' - '__lens:anchor.center__' - '__lens:anchor.right_middle__' - '__lens:anchor.bottom_left__' - '__lens:anchor.bottom_middle__' - '__lens:anchor.bottom_right__' - '__lens:frame.graphite__' - '__lens:frame.emerald__' - '__lens:frame.azure__' - '__lens:frame.gold__' - '__lens:frame.crimson__' - '__lens:frame.aqua__' - '__lens:frame.jawa_bedrock__' - '__lens:frame.jawa_classic__' - '__lens:frame.jawa_console__' - '__lens:frame.jawa_elegant_green__' - '__lens:frame.jawa_elegant_blue__' - '__lens:frame.jawa_elegant_purple__' - '__lens:frame.jawa_elegant_gold__' - '__lens:frame.jawa_stone__' - '__lens:frame.jawa_wood__' - '__lens:frame.jawa_iron__' - '__lens:frame.jawa_gold_ingot__' - '__lens:frame.jawa_diamond__' - '__lens:frame.jawa_borderless_light__' - '__lens:frame.jawa_borderless_dark__' - '__lens:opacity.50__' - '__lens:opacity.65__' - '__lens:opacity.90__' - '__lens:opacity.100__' - '__lens:scale.small__' - '__lens:scale.large__' - '__lens:inv_theme.jawa__' - '__lens:inv_theme.dark__' - '__lens:inv_theme.clean__')",
+
+		"controls": [
+			{
+				"bg": {
+					"type": "image",
+					"$frame_texture|default": "textures/ui/purpleBorder",
+					"$frame_alpha|default": 0.75,
+					"$frame_size|default": ["100%c + 10px", "100%c + 8px"],
+					"texture": "$frame_texture",
+
+					"keep_ratio": false,
+					"bilinear": false,
+					"alpha": "$frame_alpha",
+
+					"size": "$frame_size",
+					"layer": "($layer + 1)",
+					"variables": [
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.graphite__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensBorderGraphite"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.emerald__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensBorderEmerald"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.azure__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensBorderAzure"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.gold__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensBorderGold"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.crimson__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensBorderCrimson"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.aqua__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensBorderAqua"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_bedrock__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaBedrock"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_classic__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaClassic"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_console__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaConsole"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_elegant_green__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaElegantGreen"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_elegant_blue__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaElegantBlue"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_elegant_purple__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaElegantPurple"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_elegant_gold__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaElegantGold"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_stone__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaStone"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_wood__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaWood"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_iron__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaIron"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_gold_ingot__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaGoldIngot"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_diamond__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaDiamond"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_borderless_light__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaBorderlessLight"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:frame.jawa_borderless_dark__') = $var_title_text1))",
+							"$frame_texture": "textures/ui/watiLensJawaBorderlessDark"
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:opacity.50__') = $var_title_text1))",
+							"$frame_alpha": 0.5
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:opacity.65__') = $var_title_text1))",
+							"$frame_alpha": 0.65
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:opacity.90__') = $var_title_text1))",
+							"$frame_alpha": 0.9
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:opacity.100__') = $var_title_text1))",
+							"$frame_alpha": 1.0
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:scale.small__') = $var_title_text1))",
+							"$frame_size": ["100%c + 7px", "100%c + 5px"]
+						},
+						{
+							"requires": "(not (($var_title_text1 - '__lens:scale.large__') = $var_title_text1))",
+							"$frame_size": ["100%c + 15px", "100%c + 12px"]
+						}
+					],
+
+					"controls": [
+						{
+							"hori": {
+								"type": "stack_panel",
+								"orientation": "horizontal",
+
+								"size": ["100%c", "100%cm"],
+								"min_size": ["100%c", 20],
+								"use_child_anchors": true,
+
+								"$tooltip_renderer_type": "('%.2s' * ($var_title_text - ('%.6s' * $var_title_text)))",
+
+								"controls": [
+									{
+										"icon_panel": {
+											"type": "stack_panel",
+											"orientation": "horizontal",
+
+											"anchor_from": "top_left",
+											"anchor_to": "top_left",
+											"size": ["100%c", "100%cm"],
+											"offset": [0, "150%y"],
+											"use_child_anchors": true,
+
+											"$set_ignored|default": false,
+
+											"$ignore_block_icon|default": false,
+											"$ignore_entity_icon|default": false,
+
+											"variables": [
+												{
+													"requires": "(('%.10s' * ($var_title_text - ('%.7s' * $var_title_text))) = ':-00000NaN')",
+													"$ignore_block_icon": true
+												},
+												{
+													"requires": "($var_subtitle_text = '0000000000000')",
+													"$ignore_entity_icon": true
+												},
+
+												/* 無視されるケースを処理 -- アイコンが無効な場合は非表示 */
+												{
+													"requires": "($ignore_block_icon and ($tooltip_renderer_type = 'A:'))",
+													"$set_ignored": true
+												},
+												{
+													"requires": "($ignore_entity_icon and not ($tooltip_renderer_type = 'A:'))",
+													"$set_ignored": true
+												}
+											],
+
+											"controls": [
+												{
+													"left_padding@common.empty_panel": {
+														"size": [0.75, 1],
+
+														/* エンティティ画像テクスチャにのみ表示 */
+														"visible": "(not ($tooltip_renderer_type = 'A:'))",
+														"ignored": "$ignore_entity_icon"
+													}
+												},
+												{
+													"renderer@common.empty_panel": {
+														"$lens_icon_size|default": [20, 20],
+														"size": "$lens_icon_size",
+														"ignored": "$set_ignored",
+														"variables": [
+															{
+																"requires": "(not (($var_title_text1 - '__lens:scale.small__') = $var_title_text1))",
+																"$lens_icon_size": [17, 17]
+															},
+															{
+																"requires": "(not (($var_title_text1 - '__lens:scale.large__') = $var_title_text1))",
+																"$lens_icon_size": [24, 24]
+															}
+														],
+
+														"controls": [
+															{
+																"block@wati_lens_tile.item_aux_inv_renderer": {
+																	"size": ["100%", "100%"],
+
+																	"visible": "($tooltip_renderer_type = 'A:')"
+																}
+															},
+															{
+																"entity@wati_lens_entity.entity_portrait_renderer": {
+																	"size": ["100% - 5px", "100%x"],
+
+																	"visible": "(not ($tooltip_renderer_type = 'A:'))",
+																	"ignored": "$ignore_entity_icon"
+																}
+															}
+														]
+													}
+												},
+												{
+													"right_padding@common.empty_panel": {
+														"size": [5.25, 1],
+														"ignored": "$set_ignored"
+													}
+												},
+
+												{
+													/* 内部エラーを避けるためにダミー要素を追加し、このスタックパネルを満たしたままにする */
+													"empty@common.empty_panel": {
+														"size": [1, 1],
+														"ignored": "(not $set_ignored)"
+													}
+												}
+											]
+										}
+									},
+									{
+										"information_panel@common.empty_panel": {
+											"anchor_from": "top_left",
+											"anchor_to": "top_left",
+											"size": ["100%cm", "100%cm"],
+											"offset": [1, 0],
+
+											"controls": [
+												{
+													"label_stack": {
+														"type": "stack_panel",
+														"orientation": "vertical",
+
+														"anchor_from": "top_left",
+														"anchor_to": "top_left",
+														"size": ["100%cm", "100%c"],
+
+														"controls": [
+															//* _lens:A:zz,t;zz,z: ...
+															{
+																"hover_name_and_namespace@wati_lens_common.label": {
+																	"min_size": ["default", 20],
+																	"$lens_font_scale|default": 1.0,
+																	"font_scale_factor": "$lens_font_scale",
+
+																	"text": "$text",
+																	"variables": [
+																		{
+																			"requires": "(not (($var_title_text1 - '__lens:scale.small__') = $var_title_text1))",
+																			"$lens_font_scale": 0.9
+																		},
+																		{
+																			"requires": "(not (($var_title_text1 - '__lens:scale.large__') = $var_title_text1))",
+																			"$lens_font_scale": 1.15
+																		},
+																		{
+																			"requires": "($tooltip_renderer_type = 'A:')",
+																			"$text": "('' + ($var_title_text - ('%.18s' * $var_title_text)) - 'tile.' - 'entity.' - '.name' - '__lens:inv.furnace__' - '__lens:inv.brewstand__' - '__lens:inv.chest__' - '__lens:inv.chest_9__' - '__lens:inv.chest_extended__' - '__lens:inv.dropper__' - '__lens:inv.hopper__' - '__lens:inv.size_1__' - '__lens:inv.size_2__' - '__lens:inv.size_3__' - '__lens:inv.size_4__' - '__lens:inv.size_5__' - '__lens:inv.size_6__' - '__lens:inv.size_7__' - '__lens:inv.size_8__' - '__lens:inv.size_9__' - '__lens:inv.size_10__' - '__lens:inv.size_11__' - '__lens:inv.size_12__' - '__lens:inv.size_13__' - '__lens:inv.size_14__' - '__lens:inv.size_15__' - '__lens:inv.size_16__' - '__lens:inv.size_17__' - '__lens:inv.size_18__' - '__lens:inv.size_19__' - '__lens:inv.size_20__' - '__lens:inv.size_21__' - '__lens:inv.size_22__' - '__lens:inv.size_23__' - '__lens:inv.size_24__' - '__lens:inv.size_25__' - '__lens:inv.size_26__' - '__lens:inv.size_27__' - '__lens:inv.size_28__' - '__lens:inv.size_29__' - '__lens:inv.size_30__' - '__lens:inv.size_31__' - '__lens:inv.size_32__' - '__lens:inv.size_33__' - '__lens:inv.size_34__' - '__lens:inv.size_35__' - '__lens:inv.size_36__' - '__lens:inv.size_37__' - '__lens:inv.size_38__' - '__lens:inv.size_39__' - '__lens:inv.size_40__' - '__lens:inv.size_41__' - '__lens:inv.size_42__' - '__lens:inv.size_43__' - '__lens:inv.size_44__' - '__lens:inv.size_45__' - '__lens:inv.size_46__' - '__lens:inv.size_47__' - '__lens:inv.size_48__' - '__lens:inv.size_49__' - '__lens:inv.size_50__' - '__lens:inv.size_51__' - '__lens:inv.size_52__' - '__lens:inv.size_53__' - '__lens:inv.size_54__' - '__lens:inv.size_55__' - '__lens:inv.size_56__' - '__lens:inv.size_57__' - '__lens:inv.size_58__' - '__lens:inv.size_59__' - '__lens:inv.size_60__' - '__lens:inv.size_61__' - '__lens:inv.size_62__' - '__lens:inv.size_63__' - '__lens:inv.size_64__' - '__lens:inv.size_65__' - '__lens:inv.size_66__' - '__lens:inv.size_67__' - '__lens:inv.size_68__' - '__lens:inv.size_69__' - '__lens:inv.size_70__' - '__lens:inv.size_71__' - '__lens:inv.size_72__' - '__lens:inv.size_73__' - '__lens:inv.size_74__' - '__lens:inv.size_75__' - '__lens:inv.size_76__' - '__lens:inv.size_77__' - '__lens:inv.size_78__' - '__lens:inv.size_79__' - '__lens:inv.size_80__' - '__lens:inv.size_81__' - '__lens:inv.size_82__' - '__lens:inv.size_83__' - '__lens:inv.size_84__' - '__lens:inv.size_85__' - '__lens:inv.size_86__' - '__lens:inv.size_87__' - '__lens:inv.size_88__' - '__lens:inv.size_89__' - '__lens:inv.size_90__' - '__lens:inv.size_91__' - '__lens:inv.size_92__' - '__lens:inv.size_93__' - '__lens:inv.size_94__' - '__lens:inv.size_95__' - '__lens:inv.size_96__' - '__lens:inv.size_97__' - '__lens:inv.size_98__' - '__lens:inv.size_99__')"
+																		},
+																		{
+																			"requires": "(not ($tooltip_renderer_type = 'A:'))",
+																			"$text": "('' + ($var_title_text - ('%.348s' * $var_title_text) - '__lens:humanoid.' - '__lens:numeric_health_armor__'))"
+																		}
+																	]
+																}
+															},
+
+															{
+																"inventory_items@common.empty_panel": {
+																	"size": ["100%c", "100%cm + 3px"],
+																	"controls": [
+																		{
+																			"furnace_inventory@wati_lens_tile.furnace_inventory": {
+																				"ignored": "(($var_title_text - '__lens:inv.furnace__') = $var_title_text)"
+																			}
+																		},
+																		{
+																			"brewing_stand_inventory@wati_lens_tile.brewing_stand_inventory": {
+																				"ignored": "(($var_title_text - '__lens:inv.brewstand__') = $var_title_text)"
+																			}
+																		},
+																		{
+																			"chest_inventory@wati_lens_tile.chest_inventory": {
+																				"ignored": "(($var_title_text - '__lens:inv.chest__') = $var_title_text)"
+																			}
+																		},
+																		{
+																			"chest_inventory_9@wati_lens_tile.chest_inventory_9": {
+																				"ignored": "(($var_title_text - '__lens:inv.chest_9__') = $var_title_text)"
+																			}
+																		},
+																		{
+																			"chest_inventory_extended@wati_lens_tile.chest_inventory_extended": {
+																				"ignored": "(($var_title_text - '__lens:inv.chest_extended__') = $var_title_text)"
+																			}
+																		},
+																		{
+																			"dropper_inventory@wati_lens_tile.dropper_inventory": {
+																				"ignored": "(($var_title_text - '__lens:inv.dropper__') = $var_title_text)"
+																			}
+																		},
+																		{
+																			"hopper_inventory@wati_lens_tile.hopper_inventory": {
+																				"ignored": "(($var_title_text - '__lens:inv.hopper__') = $var_title_text)"
+																			}
+																		}
+																	],
+																	"ignored": "(($var_title_text - '__lens:inv.') = $var_title_text)"
+																}
+															},
+
+															{
+																"block_states@common.empty_panel": {
+																	"size": ["100%cm", "100%cm"],
+																	"controls": [
+																		{
+																			"border@wati_lens_common.image": {
+																				"size": ["100%c + 4px", "100%c + 4px"],
+																				"texture": "textures/r4isen1920/waila/border_center",
+
+																				"controls": [
+																					{
+																						"list@wati_lens_common.label": {
+																							"text": "($var_subtitle_text - '__lens:block_states__')",
+																							"font_scale_factor": 0.75
+																						}
+																					}
+																				],
+
+																				"ignored": "(not ($tooltip_renderer_type = 'A:'))"
+																			}
+																		}
+																	],
+																	"ignored": "(($var_subtitle_text - '__lens:block_states__') = $var_subtitle_text)"
+																}
+															}
+														]
+													}
+												},
+
+												//* _lens:B:yyyyyyyyyyyyyyyyyyyydddddddddd ...
+												{
+													"entity_metadatas@common.empty_panel": {
+														"anchor_from": "top_left",
+														"anchor_to": "top_left",
+														"size": ["100%c", "100%c - 10px"],
+														"offset": [0, 11],
+
+														/* エンティティをレンダリングしていない場合は無視 */
+														"ignored": "($tooltip_renderer_type = 'A:')",
+
+														"controls": [
+															{
+																"verti": {
+																	"type": "stack_panel",
+																	"orientation": "vertical",
+
+																	"anchor_from": "top_left",
+																	"anchor_to": "top_left",
+																	"size": ["100%cm", "100%c"],
+
+																	"controls": [
+																		{
+																			"top_padding@common.empty_panel": {
+																				"size": [1, 0.5]
+																			}
+																		},
+
+																		{
+																			"health_0@wati_lens_entity.health_renderer_0": {}
+																		},
+																		{
+																			"health_1@wati_lens_entity.health_renderer_1": {}
+																		},
+
+																		{
+																																													"numeric_health_armor_padding@common.empty_panel": {
+																																														"size": [0, 8.5],
+																																														"ignored": "(($var_title_text - '__lens:numeric_health_armor__') = $var_title_text)"
+																																													}
+																																												},
+
+																																												{
+																			"armor@wati_lens_entity.armor_renderer": {}
+																		},
+
+																		{
+																			"effects_padding_top@common.empty_panel": {
+																				"$size": [0, 0.5],
+																				"size": "$size",
+
+																				"$is_int_health": "(('' + ('%.2s' * ($var_title_text - ('%.8s' * $var_title_text)))) = 'yx')",
+																				"variables": {
+																					"requires": "($is_int_health)",
+																					"$size": [0, 8.5]
+																				},
+
+																				"ignored": "(('%.3s' * ($var_title_text - ('%.345s' * $var_title_text))) = 'e00')"
+																			}
+																		},
+																		{
+																			"effects@wati_lens_entity.effects_renderer": {} 
+																		}
+																	]
+																}
+															}
+														]
+													}
+												}
+											]
+										}
+									},
+									{
+										"tags_panel@wati_lens_tile.block_tags": {} 
+									}
+								]
+							}
+						}
+					],
+
+					"ignored": "((not ('%.6s' * $var_title_text = '_lens:')) or (not (($var_title_text - '__lens_clear__') = $var_title_text)))"
+				}
+			}
+		]
+	},
+
+	"centerer@common.empty_panel": {
+		"$s_anchor|default": "top_middle",
+
+		"size": ["100%", "100%"],
+
+		/* 変数を初期化 */
+		"$var_title_text1": "$title_text",
+		"$var_subtitle_text": "$subtitle_text",
+
+		"variables": [
+			{
+				"requires": "(not (($var_title_text1 - '__lens:anchor.top_left__') = $var_title_text1))",
+				"$s_anchor": "top_left"
+			},
+			{
+				"requires": "(not (($var_title_text1 - '__lens:anchor.top_middle__') = $var_title_text1))",
+				"$s_anchor": "top_middle"
+			},
+			{
+				"requires": "(not (($var_title_text1 - '__lens:anchor.top_right__') = $var_title_text1))",
+				"$s_anchor": "top_right"
+			},
+			{
+				"requires": "(not (($var_title_text1 - '__lens:anchor.left_middle__') = $var_title_text1))",
+				"$s_anchor": "left_middle"
+			},
+			{
+				"requires": "(not (($var_title_text1 - '__lens:anchor.center__') = $var_title_text1))",
+				"$s_anchor": "center"
+			},
+			{
+				"requires": "(not (($var_title_text1 - '__lens:anchor.right_middle__') = $var_title_text1))",
+				"$s_anchor": "right_middle"
+			},
+			{
+				"requires": "(not (($var_title_text1 - '__lens:anchor.bottom_left__') = $var_title_text1))",
+				"$s_anchor": "bottom_left"
+			},
+			{
+				"requires": "(not (($var_title_text1 - '__lens:anchor.bottom_middle__') = $var_title_text1))",
+				"$s_anchor": "bottom_middle"
+			},
+			{
+				"requires": "(not (($var_title_text1 - '__lens:anchor.bottom_right__') = $var_title_text1))",
+				"$s_anchor": "bottom_right"
+			}
+		],
+
+		"controls": [
+			{
+				"main@wati_lens_main.main": {
+					"anchor_from": "$s_anchor",
+					"anchor_to": "$s_anchor",
+
+					"$offset|default": [0, 0],
+					"offset": "$offset",
+
+					"variables": [
+						// special offset for legacy top middle positions on touch
+						// this is to ensure that the WAILA doesn't overlap with the pause menu buttons
+						{
+							"requires": "($s_anchor = 'top_middle' and $touch)",
+							"$offset": [ 0, 20 ]
+						},
+						// offset to avoid clipping with the hotbar
+						{
+							"requires": "($s_anchor = 'bottom_middle')",
+							"$offset": [ 0, -46 ]
+						}
+					]
+				}
+			}
+		]
+	}
+}
